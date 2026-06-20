@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fusion Hub — a curated directory of resources, organizations, projects, and learning material about nuclear fusion energy." />
+  <title>Fusion Hub · Nuclear Fusion Information & Links</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%9B%EF%B8%8F%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">⚛</span>
+        <span class="brand-name">Fusion<span class="accent">Hub</span></span>
+      </a>
+      <nav class="nav">
+        <a href="#basics">Basics</a>
+        <a href="#approaches">Approaches</a>
+        <a href="#links">Resources</a>
+        <a href="#projects">Projects</a>
+        <a href="#glossary">Glossary</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <p class="eyebrow">The energy of the stars</p>
+      <h1>Everything about <span class="grad">nuclear fusion</span>, in one place.</h1>
+      <p class="lede">
+        A curated hub of trusted resources, major research projects, organizations,
+        and learning material — so you can understand how fusion works and follow
+        the race to make it a practical energy source.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#links">Browse resources</a>
+        <a class="btn btn-ghost" href="#basics">Learn the basics</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><span class="stat-num">150M °C</span><span class="stat-label">Plasma temp. for D-T fusion</span></div>
+        <div class="stat"><span class="stat-num">4×</span><span class="stat-label">Energy per kg vs. fission</span></div>
+        <div class="stat"><span class="stat-num">2022</span><span class="stat-label">First lab ignition (NIF)</span></div>
+      </div>
+    </section>
+
+    <!-- BASICS -->
+    <section id="basics" class="section container">
+      <div class="section-head">
+        <h2>What is nuclear fusion?</h2>
+        <p>The reaction that powers the Sun — and a candidate for clean, abundant energy on Earth.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">☀️</div>
+          <h3>The reaction</h3>
+          <p>Light atomic nuclei (typically hydrogen isotopes <em>deuterium</em> and <em>tritium</em>) fuse into heavier nuclei. A tiny amount of mass is converted to energy via E = mc².</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🔥</div>
+          <h3>Why it's hard</h3>
+          <p>Nuclei repel each other. Fusion needs extreme temperature and pressure to overcome that barrier — over 100 million °C, hotter than the core of the Sun.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🌱</div>
+          <h3>Why it matters</h3>
+          <p>Fusion fuel is abundant, produces no greenhouse gases or long-lived radioactive waste, and cannot melt down. It promises safe, large-scale, low-carbon power.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">⚖️</div>
+          <h3>Fusion vs. fission</h3>
+          <p>Fission <em>splits</em> heavy atoms (uranium); today's reactors use it. Fusion <em>joins</em> light atoms, releasing more energy per kilogram with far less waste.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- APPROACHES -->
+    <section id="approaches" class="section container">
+      <div class="section-head">
+        <h2>How scientists try to do it</h2>
+        <p>Two leading approaches to confining a burning plasma long enough to release net energy.</p>
+      </div>
+      <div class="cards two">
+        <article class="card tall">
+          <div class="card-icon">🧲</div>
+          <h3>Magnetic confinement (MCF)</h3>
+          <p>Powerful magnetic fields hold a hot plasma in a donut-shaped chamber so it never touches the walls.</p>
+          <ul class="ticks">
+            <li><strong>Tokamak</strong> — the most studied design (ITER, JET, EAST).</li>
+            <li><strong>Stellarator</strong> — twisted coils for steadier plasma (Wendelstein 7-X).</li>
+          </ul>
+        </article>
+        <article class="card tall">
+          <div class="card-icon">🎯</div>
+          <h3>Inertial confinement (ICF)</h3>
+          <p>Lasers compress and heat a tiny fuel pellet so fast that fusion happens before it flies apart.</p>
+          <ul class="ticks">
+            <li><strong>NIF</strong> achieved scientific energy gain (ignition) in Dec 2022.</li>
+            <li>Pursued by labs and startups for fast, pulsed power.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- LINKS / RESOURCES -->
+    <section id="links" class="section container">
+      <div class="section-head">
+        <h2>Resource directory</h2>
+        <p>Hand-picked, authoritative places to learn more, follow the news, and dive deep.</p>
+      </div>
+
+      <h3 class="group-title">🏛️ Organizations & official bodies</h3>
+      <div class="links-grid">
+        <a class="link-card" href="https://www.iter.org/" target="_blank" rel="noopener">
+          <span class="link-host">iter.org</span>
+          <span class="link-title">ITER</span>
+          <span class="link-desc">The world's largest tokamak — a 35-nation collaboration in France.</span>
+        </a>
+        <a class="link-card" href="https://www.iaea.org/topics/nuclear-fusion" target="_blank" rel="noopener">
+          <span class="link-host">iaea.org</span>
+          <span class="link-title">IAEA — Fusion</span>
+          <span class="link-desc">UN atomic agency: fusion programmes, data and conferences.</span>
+        </a>
+        <a class="link-card" href="https://www.euro-fusion.org/" target="_blank" rel="noopener">
+          <span class="link-host">euro-fusion.org</span>
+          <span class="link-title">EUROfusion</span>
+          <span class="link-desc">European consortium coordinating fusion research and JET/JT-60SA.</span>
+        </a>
+        <a class="link-card" href="https://www.energy.gov/science/fes/fusion-energy-sciences" target="_blank" rel="noopener">
+          <span class="link-host">energy.gov</span>
+          <span class="link-title">US DOE — Fusion Energy Sciences</span>
+          <span class="link-desc">The main US government fusion research program.</span>
+        </a>
+        <a class="link-card" href="https://www.ukaea.uk/" target="_blank" rel="noopener">
+          <span class="link-host">ukaea.uk</span>
+          <span class="link-title">UK Atomic Energy Authority</span>
+          <span class="link-desc">Operates JET and the STEP spherical-tokamak programme.</span>
+        </a>
+        <a class="link-card" href="https://fusionindustryassociation.org/" target="_blank" rel="noopener">
+          <span class="link-host">fusionindustryassociation.org</span>
+          <span class="link-title">Fusion Industry Association</span>
+          <span class="link-desc">The voice of the private fusion industry; annual sector reports.</span>
+        </a>
+      </div>
+
+      <h3 class="group-title">🔬 Major experiments & labs</h3>
+      <div class="links-grid">
+        <a class="link-card" href="https://lasers.llnl.gov/" target="_blank" rel="noopener">
+          <span class="link-host">lasers.llnl.gov</span>
+          <span class="link-title">National Ignition Facility (NIF)</span>
+          <span class="link-desc">The laser facility that first achieved fusion ignition (2022).</span>
+        </a>
+        <a class="link-card" href="https://www.ipp.mpg.de/w7x" target="_blank" rel="noopener">
+          <span class="link-host">ipp.mpg.de</span>
+          <span class="link-title">Wendelstein 7-X</span>
+          <span class="link-desc">The world's largest stellarator, at Max Planck IPP, Germany.</span>
+        </a>
+        <a class="link-card" href="https://www.pppl.gov/" target="_blank" rel="noopener">
+          <span class="link-host">pppl.gov</span>
+          <span class="link-title">Princeton Plasma Physics Lab</span>
+          <span class="link-desc">Leading US national lab for plasma and fusion science.</span>
+        </a>
+        <a class="link-card" href="https://www.psfc.mit.edu/" target="_blank" rel="noopener">
+          <span class="link-host">psfc.mit.edu</span>
+          <span class="link-title">MIT Plasma Science & Fusion Center</span>
+          <span class="link-desc">High-field magnet research behind the SPARC tokamak.</span>
+        </a>
+      </div>
+
+      <h3 class="group-title">🚀 Private fusion companies</h3>
+      <div class="links-grid">
+        <a class="link-card" href="https://cfs.energy/" target="_blank" rel="noopener">
+          <span class="link-host">cfs.energy</span>
+          <span class="link-title">Commonwealth Fusion Systems</span>
+          <span class="link-desc">MIT spin-off building SPARC with high-temperature superconductors.</span>
+        </a>
+        <a class="link-card" href="https://www.tae.com/" target="_blank" rel="noopener">
+          <span class="link-host">tae.com</span>
+          <span class="link-title">TAE Technologies</span>
+          <span class="link-desc">Field-reversed configuration aiming for aneutronic p-B11 fusion.</span>
+        </a>
+        <a class="link-card" href="https://general-fusion.com/" target="_blank" rel="noopener">
+          <span class="link-host">general-fusion.com</span>
+          <span class="link-title">General Fusion</span>
+          <span class="link-desc">Canadian company pursuing magnetized target fusion.</span>
+        </a>
+        <a class="link-card" href="https://www.tokamakenergy.com/" target="_blank" rel="noopener">
+          <span class="link-host">tokamakenergy.com</span>
+          <span class="link-title">Tokamak Energy</span>
+          <span class="link-desc">UK firm developing compact spherical tokamaks.</span>
+        </a>
+      </div>
+
+      <h3 class="group-title">📚 Learn & explore</h3>
+      <div class="links-grid">
+        <a class="link-card" href="https://en.wikipedia.org/wiki/Nuclear_fusion" target="_blank" rel="noopener">
+          <span class="link-host">wikipedia.org</span>
+          <span class="link-title">Nuclear fusion — Wikipedia</span>
+          <span class="link-desc">A thorough, referenced overview of the physics and history.</span>
+        </a>
+        <a class="link-card" href="https://www.iter.org/sci/Fusion" target="_blank" rel="noopener">
+          <span class="link-host">iter.org</span>
+          <span class="link-title">ITER — What is fusion?</span>
+          <span class="link-desc">Clear explainers on the science and the road to fusion power.</span>
+        </a>
+        <a class="link-card" href="https://www.youtube.com/watch?v=mZsaaturR6E" target="_blank" rel="noopener">
+          <span class="link-host">youtube.com</span>
+          <span class="link-title">Fusion explained (video)</span>
+          <span class="link-desc">Accessible video introductions to how fusion energy works.</span>
+        </a>
+        <a class="link-card" href="https://www.world-nuclear.org/information-library/current-and-future-generation/nuclear-fusion-power.aspx" target="_blank" rel="noopener">
+          <span class="link-host">world-nuclear.org</span>
+          <span class="link-title">Nuclear Fusion Power</span>
+          <span class="link-desc">World Nuclear Association's information-library briefing.</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- PROJECTS / TIMELINE -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <h2>Milestones</h2>
+        <p>Some moments that shaped the path toward fusion energy.</p>
+      </div>
+      <ol class="timeline">
+        <li><span class="t-year">1950s</span><div><h4>First fusion devices</h4><p>Early tokamaks and pinch experiments begin in the USSR, UK and US.</p></div></li>
+        <li><span class="t-year">1997</span><div><h4>JET record</h4><p>The Joint European Torus produces 16 MW of fusion power.</p></div></li>
+        <li><span class="t-year">2010s</span><div><h4>ITER & W7-X</h4><p>Construction of ITER advances; Wendelstein 7-X begins operation.</p></div></li>
+        <li><span class="t-year">2022</span><div><h4>Ignition at NIF</h4><p>For the first time, a fusion reaction releases more energy than the laser delivered to the fuel.</p></div></li>
+        <li><span class="t-year">2025+</span><div><h4>The race to net power</h4><p>Public and private projects target demonstration of grid-relevant fusion power.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- GLOSSARY -->
+    <section id="glossary" class="section container">
+      <div class="section-head">
+        <h2>Quick glossary</h2>
+        <p>Key terms you'll meet when reading about fusion.</p>
+      </div>
+      <dl class="glossary">
+        <div><dt>Plasma</dt><dd>An ionized gas — the fourth state of matter — where fusion takes place.</dd></div>
+        <div><dt>Tokamak</dt><dd>A donut-shaped device that confines plasma using magnetic fields.</dd></div>
+        <div><dt>Stellarator</dt><dd>A confinement device with twisted coils for steady-state operation.</dd></div>
+        <div><dt>Deuterium / Tritium</dt><dd>Heavy hydrogen isotopes used as fusion fuel.</dd></div>
+        <div><dt>Q (gain)</dt><dd>Ratio of fusion energy produced to energy put in; Q &gt; 1 means net gain.</dd></div>
+        <div><dt>Ignition</dt><dd>When a fusion reaction becomes self-sustaining from its own heat.</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-mark">⚛</span>
+        <strong>Fusion<span class="accent">Hub</span></strong>
+        <p class="muted">An educational link directory for nuclear fusion. Not affiliated with the organizations listed.</p>
+      </div>
+      <p class="muted small">Built as a static site · Deployed on Vercel · © <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
